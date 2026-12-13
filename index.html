@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desk &amp; Co. | Mini Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <h1 class="logo">Desk<span>&amp;Co.</span></h1>
+      <p class="demo-pill">Demo store &middot; made-up items</p>
+      <a href="#cart" class="cart-link">Cart <span id="cart-count" class="badge">0</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h2>Stationery &amp; desk essentials</h2>
+      <p>Free delivery on orders of &#8377;500 or more. Use code <strong>SAVE10</strong> for 10% off.</p>
+    </section>
+
+    <section aria-labelledby="catalogue-title">
+      <div class="toolbar">
+        <h2 id="catalogue-title">Catalogue</h2>
+        <div class="filters">
+          <input id="search" type="search" placeholder="Search products" aria-label="Search products">
+          <div id="categories" class="chips" role="group" aria-label="Filter by category"></div>
+        </div>
+      </div>
+      <div id="product-grid" class="grid"></div>
+    </section>
+
+    <section id="cart" class="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Your cart</h2>
+      <div id="cart-body"></div>
+    </section>
+  </main>
+
+  <footer class="footer">Practice project &middot; no real products, no payments.</footer>
+
+  <dialog id="checkout-dialog" aria-labelledby="dlg-title">
+    <form method="dialog">
+      <p class="demo-banner">DEMONSTRATION ONLY &ndash; no payment is taken and no order is placed.</p>
+      <h2 id="dlg-title">Order preview</h2>
+      <div id="dialog-body"></div>
+      <div class="dialog-actions">
+        <button value="close" class="btn btn-ghost">Back to shop</button>
+        <button type="button" id="clear-after" class="btn">Finish demo &amp; clear cart</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
